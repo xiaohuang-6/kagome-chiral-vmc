@@ -1,0 +1,31 @@
+{
+  "schema": "pc-data-manifest-v1",
+  "problem_id": "PC-001467",
+  "compression": "gzip -9 -n (mtime=0)",
+  "artifacts": [
+    {
+      "file": "problem.json.gz",
+      "source": "problem.json",
+      "raw_bytes": 3910,
+      "raw_sha256": "3d6d2436873e2d1cefdc8b82b8bc2d7736cf36dd17943d3bf14c2dd5726aad03",
+      "gz_bytes": 1643,
+      "gz_sha256": "54ecb4916f72c8f11f909a2c50967d15c8a3c8f480d0973f015937c9d46442e0"
+    },
+    {
+      "file": "results.json.gz",
+      "source": "results.json",
+      "raw_bytes": 28204,
+      "raw_sha256": "84346cd289dcd2574b5e183d538c3c60d2d653850a0385b6ed8bc423705a59fe",
+      "gz_bytes": 2673,
+      "gz_sha256": "9f214a4ff551e07ae53f757d6f09868691aaace773c2002b8a1ab2b75e862e77"
+    },
+    {
+      "file": "solve.cpp.gz",
+      "source": "solve.cpp",
+      "raw_bytes": 23552,
+      "raw_sha256": "906ee65b7980ad7fe463187bb699dd709bd5fdd67ca92b787c37640d5dddb10a",
+      "gz_bytes": 6662,
+      "gz_sha256": "fd1ddd036dad68a08f76eaea846dc991fd15bc1aa860d423d80159e0510a4950"
+    }
+  ]
+}

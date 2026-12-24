@@ -1,0 +1,51 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-001467",
+  "title": "Projected variational energies of chiral kagome spin liquids and valence-bond crystals",
+  "status": "partially_resolved",
+  "contribution_type": "gutzwiller_projected_fermionic_vmc_benchmark_and_audit",
+  "arithmetic": "pure_python3_stdlib_zero_external_dependencies",
+  "vmc_results": {
+    "hamiltonian": "kagome spin-1/2 nearest-neighbor Heisenberg AF (J=1)",
+    "clusters_N": [48, 72, 108, 144],
+    "n_chains": 128,
+    "ansaetze_per_cluster": 12,
+    "total_records": 48,
+    "competitors_evaluated": 44,
+    "competitors_higher_than_dsl": 44,
+    "dsl_energy_N48": -0.42931254,
+    "dsl_error_N48": 0.00006366,
+    "dsl_energy_N72": -0.42979525,
+    "dsl_error_N72": 0.00004971,
+    "dsl_energy_N108": -0.42873594,
+    "dsl_error_N108": 0.00006221,
+    "dsl_energy_N144": -0.42848245,
+    "dsl_error_N144": 0.00006177,
+    "min_delta_e_vs_dsl": 0.00157085,
+    "min_z_score": 16.5,
+    "min_competitor_case": "N=48 VBC12_d0.20",
+    "monotone_in_theta_csl": true,
+    "monotone_in_delta_vbc12": true,
+    "max_flux_tri_err_verified": 3.14e-16,
+    "max_flux_hex_err_verified": 5.98e-16,
+    "sherman_morrison_residual": 5.02e-15,
+    "shell_effect_caveat": "Large WLS chi2/dof reflects boundary-condition (APBC/PBC at N=108) and momentum-shell effects (sp_gap=0.0444 for VBC12_d0.20 at N=108); formal WLS errors are not claimed as continuum uncertainties.",
+    "schwinger_boson_z2_csl_tested": false,
+    "qdm_chiral_vbc_tested": false
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 bash verify.sh",
+    "check_output_sha256": "13e3d970e88bae86d441a5191cf9e009a5a7c9ec003f7034aa530f41df455c92",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/1209.1858",
+    "https://arxiv.org/abs/2108.02847",
+    "https://arxiv.org/abs/2307.01149",
+    "https://arxiv.org/abs/2203.07321",
+    "https://arxiv.org/abs/1110.5440",
+    "https://arxiv.org/abs/1109.5616"
+  ]
+}

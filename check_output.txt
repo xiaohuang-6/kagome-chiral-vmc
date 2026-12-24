@@ -1,0 +1,13 @@
+PC-001467 VERIFICATION PASSED
+manifest_artifacts: 3/3 SHA-256 verified
+lattice_geometry: 4 clusters (N=48,72,108,144), 4-regular, 2N bonds, David-star N/2 bonds
+flux_checks: max_tri_err=3.14e-16 max_hex_err=5.98e-16 unit_cell_sum_err=1.61e-16
+algebraic_checks: singlet_E=-0.750000 triplet_E=+0.250000 sherman_morrison_err=5.02e-15
+records_verified: 48 (12 ansaetze x 4 clusters)
+arithmetic_residuals: max_delta_e_err=1.00e-08 max_prop_err=8.70e-09 max_reported_flux_err=0.00e+00
+dsl_dominance: 44/44 competitors strictly higher in energy (min_dE=+0.001571, min_z=16.5 at N=48 VBC12_d0.20)
+wls_1_over_N_DSL: E_inf=-0.428269 +/- 0.000081 (chi2/dof=97.3; shell-effect dominated)
+wls_1_over_N_CSL_th0.2618: E_inf=-0.424597 +/- 0.000073 dE_inf=+0.003621 (chi2/dof=266.0)
+wls_1_over_N_VBC12_d0.20: E_inf=-0.424628 +/- 0.000084 dE_inf=+0.003644 (chi2/dof=560.9)
+wls_1_over_N_CVBC12_th0.5236_d0.20: E_inf=-0.417625 +/- 0.000090 dE_inf=+0.010639 (chi2/dof=10.1)
+tamper_tests_rejected: 12/12
